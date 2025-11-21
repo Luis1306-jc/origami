@@ -1,0 +1,97 @@
+:root {
+    --origami-orange: #FF9800;
+    --origami-blue: #35D6FB;
+    --origami-pink: #FF7575;
+    --origami-yellow: #FFD09F;
+    --white: #FFFFFF;
+    --gray-light: #F4F4F4;
+    --gray-mid: #A8A8A8;
+    --gray-dark: #464646;
+}
+
+body {
+    font-family: "SF UI Display", "Poppins", sans-serif;
+    background-color: var(--white);
+    color: var(--gray-dark);
+}
+
+.btn-primary-origami {
+    background: var(--origami-orange);
+    color: #fff;
+    border-radius: 10px;
+    font-weight: 600;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-primary-origami:hover {
+    opacity: 0.9;
+}
+
+.btn-outline-origami {
+    background: #fff;
+    color: var(--origami-orange);
+    border: 2px solid var(--origami-orange);
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-outline-origami:hover {
+    background: var(--origami-orange);
+    color: #fff;
+}
+
+/* Tarjetas y fondos */
+.card {
+    background: var(--white);
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Hero */
+.hero {
+    padding: 90px 0;
+    background: var(--origami-pink);
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.hero p {
+    font-size: 1.2rem;
+}
+
+/* Títulos de sección */
+.titulo-seccion {
+    border-left: 6px solid var(--origami-pink);
+    padding-left: 12px;
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+/* Footer */
+footer {
+    background: var(--origami-yellow);
+    padding: 25px 0;
+    text-align: center;
+    margin-top: 60px;
+}
+
+/* Iconos */
+.icon-origami {
+    width: 32px;
+    height: 32px;
+    fill: var(--gray-dark);
+}
+
+/* Secciones */
+.section-soft {
+    background: var(--gray-light);
+    padding: 60px 0;
+}

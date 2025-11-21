@@ -1,0 +1,117 @@
+/* css/figuras.css */
+body {
+    margin: 0;
+    font-family: "SF UI Display", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #464646;
+    background: #FFFFFF;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.navbar {
+    background: #FFFFFF;
+    border-bottom: 1px solid #F4F4F4;
+}
+
+.nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 14px 0;
+}
+
+.brand-logo {
+    width: 56px;
+    height: 56px;
+}
+
+.nav-links a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #464646;
+    font-weight: 600;
+}
+
+.page-header {
+    padding: 36px 0;
+    text-align: center;
+    border-bottom: 1px solid #F4F4F4;
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.main {
+    padding: 28px 0;
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 28px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: #FFFFFF;
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid #F4F4F4;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+}
+
+.card h3 {
+    margin: 8px 0;
+}
+
+.sidebar .box {
+    background: #FFFFFF;
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid #F4F4F4;
+}
+
+.categories li {
+    list-style: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.categories li:hover {
+    background: #EBFBFF;
+    color: #35D6FB;
+}
+
+.site-footer {
+    background: #FFFFFF;
+    border-top: 1px solid #F4F4F4;
+    padding: 26px 0;
+    margin-top: 40px;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@media (max-width:900px) {
+    .main {
+        grid-template-columns: 1fr
+    }
+
+    .nav-links {
+        display: none
+    }
+}
